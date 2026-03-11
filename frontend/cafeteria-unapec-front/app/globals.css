@@ -1,0 +1,184 @@
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tema Cafetería - Colores cálidos y acogedores */
+@layer base {
+  :root {
+    /* Colores principales de la cafetería */
+    --cafe-cream: #FDF6EC;
+    --cafe-dark-brown: #3E1C00;
+    --cafe-orange: #E07B39;
+    --cafe-light-brown: #D4A574;
+    --cafe-medium-brown: #8B5E3C;
+    --cafe-table-alt: #FAF0E6;
+
+    --background: oklch(1 0 0);
+    --foreground: oklch(0.145 0 0);
+    --card: oklch(1 0 0);
+    --card-foreground: oklch(0.145 0 0);
+    --popover: oklch(1 0 0);
+    --popover-foreground: oklch(0.145 0 0);
+    --primary: oklch(0.205 0 0);
+    --primary-foreground: oklch(0.985 0 0);
+    --secondary: oklch(0.97 0 0);
+    --secondary-foreground: oklch(0.205 0 0);
+    --muted: oklch(0.97 0 0);
+    --muted-foreground: oklch(0.556 0 0);
+    --accent: oklch(0.97 0 0);
+    --accent-foreground: oklch(0.205 0 0);
+    --destructive: oklch(0.58 0.22 27);
+    --destructive-foreground: 0 0% 98%;
+    --border: oklch(0.922 0 0);
+    --input: oklch(0.922 0 0);
+    --ring: oklch(0.708 0 0);
+    --radius: 0.625rem;
+    --chart-1: oklch(0.809 0.105 251.813);
+    --chart-2: oklch(0.623 0.214 259.815);
+    --chart-3: oklch(0.546 0.245 262.881);
+    --chart-4: oklch(0.488 0.243 264.376);
+    --chart-5: oklch(0.424 0.199 265.638);
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: oklch(0.145 0 0);
+    --sidebar-primary: oklch(0.205 0 0);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.97 0 0);
+    --sidebar-accent-foreground: oklch(0.205 0 0);
+    --sidebar-border: oklch(0.922 0 0);
+    --sidebar-ring: oklch(0.708 0 0);
+  }
+  .dark {
+    --background: oklch(0.145 0 0);
+    --foreground: oklch(0.985 0 0);
+    --card: oklch(0.205 0 0);
+    --card-foreground: oklch(0.985 0 0);
+    --popover: oklch(0.205 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+    --primary: oklch(0.87 0.00 0);
+    --primary-foreground: oklch(0.205 0 0);
+    --secondary: oklch(0.269 0 0);
+    --secondary-foreground: oklch(0.985 0 0);
+    --muted: oklch(0.269 0 0);
+    --muted-foreground: oklch(0.708 0 0);
+    --accent: oklch(0.371 0 0);
+    --accent-foreground: oklch(0.985 0 0);
+    --destructive: oklch(0.704 0.191 22.216);
+    --border: oklch(1 0 0 / 10%);
+    --input: oklch(1 0 0 / 15%);
+    --ring: oklch(0.556 0 0);
+    --chart-1: oklch(0.809 0.105 251.813);
+    --chart-2: oklch(0.623 0.214 259.815);
+    --chart-3: oklch(0.546 0.245 262.881);
+    --chart-4: oklch(0.488 0.243 264.376);
+    --chart-5: oklch(0.424 0.199 265.638);
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(1 0 0 / 10%);
+    --sidebar-ring: oklch(0.556 0 0);
+  }
+  .theme {
+    --font-sans: var(--font-sans);
+  }
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    background-color: #FDF6EC;
+  }
+  html {
+    @apply font-sans;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Estilos personalizados para el tema cafetería */
+@layer components {
+  .cafe-navbar {
+    background-color: var(--cafe-dark-brown);
+    color: white;
+  }
+
+  .cafe-card {
+    background-color: white;
+    border: 1px solid #D4A574;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(62, 28, 0, 0.1);
+    padding: 1.5rem;
+  }
+
+  .cafe-card:hover {
+    box-shadow: 0 4px 12px rgba(62, 28, 0, 0.15);
+    background-color: #FDF6EC;
+  }
+
+  .cafe-btn-primary {
+    background-color: #E07B39;
+    color: white;
+    border-radius: 6px;
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+  }
+
+  .cafe-btn-primary:hover {
+    background-color: #C4632A;
+  }
+
+  .cafe-input {
+    border: 1px solid #D4A574;
+    background-color: white;
+    border-radius: 4px;
+    padding: 8px 12px;
+  }
+
+  .cafe-input:focus {
+    outline: none;
+    border-color: #E07B39;
+    box-shadow: 0 0 0 3px rgba(224, 123, 57, 0.1);
+  }
+
+  .cafe-badge-active {
+    background-color: #d4edda;
+    color: #155724;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.875rem;
+  }
+
+  .cafe-badge-inactive {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 0.875rem;
+  }
+
+  .cafe-table-header {
+    background-color: #8B5E3C;
+    color: white;
+  }
+
+  .cafe-table-row:nth-child(even) {
+    background-color: var(--cafe-cream);
+  }
+
+  .cafe-table-row:nth-child(odd) {
+    background-color: var(--cafe-table-alt);
+  }
+}

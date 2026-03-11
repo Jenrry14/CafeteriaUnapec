@@ -1,0 +1,6 @@
+@CafeteriaUnapec.API_HostAddress = http://localhost:5185
+
+GET {{CafeteriaUnapec.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
